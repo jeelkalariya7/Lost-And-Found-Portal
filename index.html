@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Lost and Found Portal</title>
+
+    <!-- EXTERNAL CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+<!-- NAVIGATION -->
+
+<nav>
+
+    <h2 style="color:white; display:inline;">
+        Lost & Found Portal
+    </h2>
+
+    <a href="#home">Home</a>
+    <a href="#items">Items</a>
+    <a href="#report">Report</a>
+    <a href="#claims">My Claims</a>
+    <a href="#contact">Contact</a>
+
+</nav>
+
+
+<!-- HOME -->
+
+<div class="home" id="home">
+
+    <h1>Lost Something?</h1>
+
+    <p>Find or report your lost belongings easily.</p>
+
+    <input type="text" id="search"
+           placeholder="Search item">
+
+    <button onclick="searchItem()">
+        Search
+    </button>
+
+</div>
+
+
+<!-- RECENT ITEMS -->
+
+<section id="items">
+
+    <h2>Recently Lost & Found Items</h2>
+
+    <div class="cards" id="itemList">
+
+        <div class="card">
+
+            <h3>Mobile Phone</h3>
+
+            <p>Category: Mobile</p>
+
+            <p>Location: College</p>
+
+            <p class="lost">LOST</p>
+
+            <button onclick="claim('Mobile Phone')">
+                Claim
+            </button>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Black Wallet</h3>
+
+            <p>Category: Wallet</p>
+
+            <p>Location: Hostel</p>
+
+            <p class="found">FOUND</p>
+
+            <button onclick="claim('Black Wallet')">
+                Claim
+            </button>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Lenovo Laptop</h3>
+
+            <p>Category: Laptop</p>
+
+            <p>Location: Library</p>
+
+            <p class="lost">LOST</p>
+
+            <button onclick="claim('Lenovo Laptop')">
+                Claim
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CATEGORIES -->
+
+<section>
+
+    <h2>Item Categories</h2>
+
+    <div class="cards">
+
+        <div class="card">Mobile Phones</div>
+
+        <div class="card">Laptops</div>
+
+        <div class="card">Wallets & Bags</div>
+
+        <div class="card">Documents</div>
+
+        <div class="card">Keys</div>
+
+        <div class="card">Jewelry</div>
+
+        <div class="card">Books</div>
+
+        <div class="card">Pets</div>
+
+    </div>
+
+</section>
+
+
+<!-- REPORT ITEM -->
+
+<section id="report">
+
+    <h2>Report Lost / Found Item</h2>
+
+    <form id="reportForm">
+
+        <label>Report Type</label>
+
+        <select id="type">
+
+            <option>Lost</option>
+            <option>Found</option>
+
+        </select>
+
+
+        <label>Item Name</label>
+
+        <input type="text"
+               id="itemName"
+               required>
+
+
+        <label>Category</label>
+
+        <select>
+
+            <option>Mobile Phones</option>
+            <option>Laptops</option>
+            <option>Wallets & Bags</option>
+            <option>Documents</option>
+            <option>Keys</option>
+            <option>Jewelry</option>
+            <option>Books</option>
+            <option>Other</option>
+
+        </select>
+
+
+        <label>Description</label>
+
+        <textarea></textarea>
+
+
+        <label>Date</label>
+
+        <input type="date">
+
+
+        <label>Time</label>
+
+        <input type="time">
+
+
+        <label>Location</label>
+
+        <input type="text">
+
+
+        <label>Upload Image</label>
+
+        <input type="file">
+
+
+        <label>Reward</label>
+
+        <input type="number">
+
+
+        <label>Contact</label>
+
+        <input type="text"
+               required>
+
+
+        <button type="submit">
+            Submit Report
+        </button>
+
+    </form>
+
+</section>
+
+
+<!-- MY CLAIMS -->
+
+<section id="claims">
+
+    <h2>My Claims</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>Mobile Phone</h3>
+
+            <p>Status: Pending</p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Black Wallet</h3>
+
+            <p class="found">Status: Approved</p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Laptop</h3>
+
+            <p class="lost">Status: Rejected</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- NOTIFICATIONS -->
+
+<section>
+
+    <h2>Notifications</h2>
+
+    <div class="card">
+
+        <p>New matching item found.</p>
+
+        <p>Your claim is under review.</p>
+
+        <p>Your claim has been approved.</p>
+
+    </div>
+
+</section>
+
+
+<!-- SUCCESS STORIES -->
+
+<section>
+
+    <h2>Success Stories</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>Phone Recovered</h3>
+
+            <p>
+                A student successfully recovered
+                their lost phone.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Wallet Returned</h3>
+
+            <p>
+                A lost wallet was returned
+                to its owner.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SAFETY TIPS -->
+
+<section>
+
+    <h2>Safety Tips</h2>
+
+    <div class="card">
+
+        <p>✔ Do not share OTP or password.</p>
+
+        <p>✔ Verify ownership before giving an item.</p>
+
+        <p>✔ Meet at a safe public place.</p>
+
+    </div>
+
+</section>
+
+
+<!-- ANNOUNCEMENTS -->
+
+<section>
+
+    <h2>Latest Announcements</h2>
+
+    <div class="card">
+
+        <h3>Admin Announcement</h3>
+
+        <p>
+            Please check item details before
+            submitting a claim.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <h2>Contact Us</h2>
+
+    <div class="card">
+
+        <p>Email: support@lostfound.com</p>
+
+        <p>Phone: +91 9876543210</p>
+
+        <p>Lost & Found Office</p>
+
+    </div>
+
+</section>
+
+
+<!-- NEWSLETTER -->
+
+<section>
+
+    <h2>Newsletter</h2>
+
+    <form onsubmit="subscribe()">
+
+        <input type="email"
+               id="email"
+               placeholder="Enter Email"
+               required>
+
+        <button type="submit">
+            Subscribe
+        </button>
+
+    </form>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>Lost & Found Portal</p>
+
+    <p>Instagram | Facebook | X</p>
+
+    <p>© 2026 Lost & Found Portal</p>
+
+</footer>
+
+
+<!-- EXTERNAL JAVASCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>
