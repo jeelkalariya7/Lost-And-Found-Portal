@@ -1,0 +1,98 @@
+body {
+    font-family: Arial;
+    background-color: #f3f1f1;
+    margin: 0;
+}
+
+/* Navigation */
+nav {
+    background-color: #174a6e;
+    padding: 15px;
+    color: white;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+/* Home */
+.home {
+    text-align: center;
+    background-color: #3498db;
+    color: white;
+    padding: 50px;
+}
+
+.home input {
+    padding: 10px;
+    width: 250px;
+}
+
+button {
+    padding: 10px;
+    background-color: #174a6e;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Section */
+section {
+    padding: 30px;
+}
+
+h2 {
+    text-align: center;
+    color: #174a6e;
+}
+
+/* Cards */
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    width: 220px;
+    border: 1px solid #ccc;
+}
+
+.lost {
+    color: red;
+}
+
+.found {
+    color: green;
+}
+
+/* Form */
+form {
+    background-color: white;
+    padding: 20px;
+    max-width: 500px;
+    margin: auto;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0 10px;
+}
+
+textarea {
+    height: 70px;
+}
+
+/* Footer */
+footer {
+    background-color: #174a6e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
